@@ -51,9 +51,9 @@ function Appointment({ formData, handleChange, handleNext, handleBack }) {
             className="w-full p-3 border border-[#D4AF37] text-black font-light outline-none bg-transparent appearance-none"
           >
             <option value="">Select a stylist</option>
-            <option value="Ayesha">Anwar</option>
-            <option value="Sarah">Obaid</option>
-            <option value="Maya">Haris</option>
+            <option value="Ayesha">Ayesha</option>
+            <option value="Sarah">Sarah</option>
+            <option value="Maya">Maya</option>
             <option value="Tariq">Tariq</option>
             <option value="Ali">Ali</option>
           </select>
